@@ -1,0 +1,60 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+.container{
+display:flex;
+height:100vh;
+}
+
+/* Left history panel */
+
+.history{
+width:250px;
+background:#1e1e2f;
+color:white;
+padding:20px;
+}
+
+.history ul{
+list-style:none;
+padding:0;
+}
+
+.history li{
+padding:8px;
+border-bottom:1px solid gray;
+}
+
+/* Chat section */
+
+.chat-section{
+flex:1;
+padding:40px;
+text-align:center;
+}
+
+#messages{
+height:300px;
+overflow-y:auto;
+border:1px solid gray;
+padding:10px;
+margin-bottom:10px;
+background:white;
+text-align:left;
+}
+
+input{
+width:70%;
+padding:10px;
+}
+
+button{
+padding:10px 15px;
+background:blue;
+color:white;
+border:none;
+cursor:pointer;
+}
